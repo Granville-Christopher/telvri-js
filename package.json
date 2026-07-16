@@ -5,7 +5,7 @@
   "author": "OpenAPI-Generator",
   "repository": {
     "type": "git",
-    "url": "https://github.com/telvri-security/telvri-js.git"
+    "url": "git+https://github.com/Granville-Christopher/telvri-js.git"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
