@@ -1,0 +1,28 @@
+{
+  "name": "@telvri/security",
+  "version": "1.0.0",
+  "description": "Official Telvri Security SDK for SIM-swap and mobile identity checks.",
+  "author": "OpenAPI-Generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/telvri-security/telvri-js.git"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^4.0 || ^5.0"
+  },
+  "keywords": [
+    "telvri",
+    "sim-swap",
+    "identity-security",
+    "fraud",
+    "openapi"
+  ]
+}
