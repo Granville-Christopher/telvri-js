@@ -1,6 +1,6 @@
 {
   "name": "@telvri/security",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Telvri Security SDK for SIM-swap and mobile identity checks.",
   "author": "OpenAPI-Generator",
   "repository": {
